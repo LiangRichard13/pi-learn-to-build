@@ -1,0 +1,8 @@
+{
+  "name": "mini-pi",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "typecheck": "tsc -b packages/*/tsconfig.json"
+  }
+}
